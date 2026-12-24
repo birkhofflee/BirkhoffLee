@@ -1,4 +1,4 @@
-<!-- built by gitlab-ci @ 2026-12-24T10:32:08.675Z -->
+<!-- built by gitlab-ci @ 2026-12-24T17:12:07.507Z -->
 ### Hey, I'm Alex.&nbsp;&nbsp;👋
 
 I'm Alex, aka birkhoff on the Internet. I'm a Senior Software Engineer and researcher at Politecnico di Milano in Deep Learning and Computer Vision.
